@@ -32,6 +32,7 @@ print(response.data[0].url)
 
 ## Related Projects
 
+- [GPT Image 2 API on Hugging Face](https://huggingface.co/Muapi/GPT-Image-2-API) — model card, pricing and OpenAPI file
 - [GPT Image 2 playground](https://muapi.ai/playground/gpt-image-2-text-to-image) — Try the model used by the prompts in this collection.
 - [MuAPI API reference](https://muapi.ai/docs/api-reference) — Integrate GPT Image 2 with a hosted API.
 - [muapi-skills](https://github.com/SamurAIGPT/muapi-skills) — Run these prompts as AI agent skills in Claude Code, Cursor, and Gemini CLI
