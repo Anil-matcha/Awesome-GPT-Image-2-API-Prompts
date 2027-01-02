@@ -47,6 +47,7 @@ These call MuAPI's hosted API, which needs a [key](https://muapi.ai/access-keys)
 
 - [GPT Image 2 API on Hugging Face](https://huggingface.co/Muapi/GPT-Image-2-API) — model card, pricing and OpenAPI file
 - [GPT Image 2 playground](https://muapi.ai/playground/gpt-image-2-text-to-image) — Try the model used by the prompts in this collection.
+- [Eimu](https://eimu.art) — Online GPT Image 2 & Nano Banana Pro generator — no relay station setup or API key required, sign in and download.
 - [MuAPI API reference](https://muapi.ai/docs/api-reference) — Integrate GPT Image 2 with a hosted API.
 - [muapi-skills](https://github.com/SamurAIGPT/muapi-skills) — Run these prompts as AI agent skills in Claude Code, Cursor, and Gemini CLI
 - [muapi-cli](https://github.com/SamurAIGPT/muapi-cli) — Run GPT-Image-2 prompts via CLI with MuAPI
