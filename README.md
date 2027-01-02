@@ -30,6 +30,19 @@ print(response.data[0].url)
 
 ---
 
+<!-- packages:start -->
+## 📦 Install
+
+| Model | Use | Install |
+| --- | --- | --- |
+| GPT Image 2 | Python | [`pip install gpt-image-2-api`](https://pypi.org/project/gpt-image-2-api/) |
+| GPT Image 2 | JavaScript / TypeScript | [`npm install gpt-image-2-api`](https://www.npmjs.com/package/gpt-image-2-api) |
+| GPT Image 2 | MCP (Claude, Cursor) | [`uvx gpt-image-2-api-mcp`](https://pypi.org/project/gpt-image-2-api-mcp/) |
+| GPT Image 2 | n8n | community node [`n8n-nodes-gpt-image-2-api`](https://www.npmjs.com/package/n8n-nodes-gpt-image-2-api) |
+
+These call MuAPI's hosted API, which needs a [key](https://muapi.ai/access-keys); every run is billed.
+<!-- packages:end -->
+
 ## Related Projects
 
 - [GPT Image 2 API on Hugging Face](https://huggingface.co/Muapi/GPT-Image-2-API) — model card, pricing and OpenAPI file
